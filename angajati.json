@@ -1,0 +1,9 @@
+[
+  {"id": 1, "nume": "Popescu Ana", "departament": "IT", "salariu": 7200.5, "vechime": 5},
+  {"id": 2, "nume": "Ionescu Mihai", "departament": "HR", "salariu": 4800.0, "vechime": 2},
+  {"id": 3, "nume": "Dumitru Elena", "departament": "IT", "salariu": 9100.0, "vechime": 8},
+  {"id": 4, "nume": "Radu Andrei", "departament": "Financiar", "salariu": 6500.75, "vechime": 4},
+  {"id": 5, "nume": "Stan Maria", "departament": "HR", "salariu": 5200.0, "vechime": 3},
+  {"id": 6, "nume": "Vasile Paul", "departament": "IT", "salariu": 5900.0, "vechime": 1},
+  {"id": 7, "nume": "Marin Ioana", "departament": "Financiar", "salariu": 8300.0, "vechime": 7}
+]
