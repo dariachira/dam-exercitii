@@ -1,0 +1,8 @@
+[
+  {"titlu": "Inception", "regizor": "Christopher Nolan", "an": 2010, "rating": 8.8, "vazut": true},
+  {"titlu": "Parasite", "regizor": "Bong Joon-ho", "an": 2019, "rating": 8.5, "vazut": true},
+  {"titlu": "Dune", "regizor": "Denis Villeneuve", "an": 2021, "rating": 8.0, "vazut": false},
+  {"titlu": "Interstellar", "regizor": "Christopher Nolan", "an": 2014, "rating": 8.7, "vazut": true},
+  {"titlu": "Oppenheimer", "regizor": "Christopher Nolan", "an": 2023, "rating": 8.3, "vazut": false},
+  {"titlu": "Amelie", "regizor": "Jean-Pierre Jeunet", "an": 2001, "rating": 8.3, "vazut": false}
+]
