@@ -1,0 +1,18 @@
+{
+  "produse": [
+    {"cod": 101, "denumire": "Laptop Lenovo", "categorie": "IT", "pret": 3499.99, "inStoc": true,
+     "furnizor": {"nume": "TechDistrib", "oras": "Bucuresti"}},
+    {"cod": 102, "denumire": "Mouse Logitech", "categorie": "IT", "pret": 129.5, "inStoc": true,
+     "furnizor": {"nume": "TechDistrib", "oras": "Bucuresti"}},
+    {"cod": 103, "denumire": "Cafetiera Philips", "categorie": "Electrocasnice", "pret": 459.0, "inStoc": false,
+     "furnizor": {"nume": "CasaPlus", "oras": "Cluj"}},
+    {"cod": 104, "denumire": "Aspirator Dyson", "categorie": "Electrocasnice", "pret": 2199.0, "inStoc": true,
+     "furnizor": {"nume": "CasaPlus", "oras": "Cluj"}},
+    {"cod": 105, "denumire": "Tastatura Razer", "categorie": "IT", "pret": 599.9, "inStoc": false,
+     "furnizor": {"nume": "GameZone", "oras": "Iasi"}},
+    {"cod": 106, "denumire": "Blender Bosch", "categorie": "Electrocasnice", "pret": 289.0, "inStoc": true,
+     "furnizor": {"nume": "CasaPlus", "oras": "Cluj"}},
+    {"cod": 107, "denumire": "Casti Sony", "categorie": "IT", "pret": 849.0, "inStoc": true,
+     "furnizor": {"nume": "GameZone", "oras": "Iasi"}}
+  ]
+}
