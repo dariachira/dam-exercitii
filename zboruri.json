@@ -1,0 +1,10 @@
+{
+  "zboruri": [
+    {"cod": "ZB101", "destinatie": "Paris", "data": "15/01/2027", "pret": 249.9, "direct": "DA"},
+    {"cod": "ZB102", "destinatie": "Roma", "data": "20/01/2027", "pret": 189.5, "direct": "DA"},
+    {"cod": "ZB103", "destinatie": "Londra", "data": "02/02/2027", "pret": 320.0, "direct": "NU"},
+    {"cod": "ZB104", "destinatie": "Viena", "data": "11/02/2027", "pret": 145.75, "direct": "DA"},
+    {"cod": "ZB105", "destinatie": "Madrid", "data": "25/02/2027", "pret": 275.0, "direct": "NU"},
+    {"cod": "ZB106", "destinatie": "Atena", "data": "05/03/2027", "pret": 210.4, "direct": "DA"}
+  ]
+}
