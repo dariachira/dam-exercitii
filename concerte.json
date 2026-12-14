@@ -1,0 +1,11 @@
+{
+  "organizator": "LiveEvents",
+  "concerte": [
+    {"id": 1, "artist": "Trupa Atlas", "locatie": "Sala Palatului", "data": "12/03/2027", "pret": 150.0, "capacitate": 4000, "soldOut": false},
+    {"id": 2, "artist": "Luna Verde", "locatie": "Arenele Romane", "data": "20/04/2027", "pret": 220.5, "capacitate": 8000, "soldOut": true},
+    {"id": 3, "artist": "Marius Vox", "locatie": "Romexpo", "data": "05/05/2027", "pret": 180.0, "capacitate": 6000, "soldOut": false},
+    {"id": 4, "artist": "Nord Echo", "locatie": "Berarie", "data": "18/05/2027", "pret": 95.0, "capacitate": 1500, "soldOut": true},
+    {"id": 5, "artist": "Ioana Dale", "locatie": "Sala Polivalenta", "data": "02/06/2027", "pret": 260.75, "capacitate": 5000, "soldOut": false},
+    {"id": 6, "artist": "Duo Aurora", "locatie": "Arenele Romane", "data": "15/06/2027", "pret": 199.9, "capacitate": 8000, "soldOut": true}
+  ]
+}
