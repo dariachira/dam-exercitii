@@ -2,17 +2,11 @@
   "oras": "Brasov",
   "actualizat": "10/12/2026",
   "hoteluri": [
-    {"nume": "Hotel Aurora", "localitate": "Poiana Brasov", "stele": 5, "pretNoapte": 520.0, "micDejun": "Da",
-     "facilitati": ["wifi", "spa", "piscina", "parcare"]},
-    {"nume": "Pensiunea Valea", "localitate": "Predeal", "stele": 3, "pretNoapte": 210.5, "micDejun": "Nu",
-     "facilitati": ["wifi", "parcare"]},
-    {"nume": "Hotel Carpati", "localitate": "Sinaia", "stele": 4, "pretNoapte": 380.0, "micDejun": "Da",
-     "facilitati": ["wifi", "spa", "parcare"]},
-    {"nume": "Vila Alpina", "localitate": "Bran", "stele": 3, "pretNoapte": 245.0, "micDejun": "Da",
-     "facilitati": ["wifi"]},
-    {"nume": "Grand Royal", "localitate": "Brasov", "stele": 5, "pretNoapte": 610.75, "micDejun": "Da",
-     "facilitati": ["wifi", "spa", "piscina", "parcare", "restaurant"]},
-    {"nume": "Hostel Central", "localitate": "Brasov", "stele": 2, "pretNoapte": 95.0, "micDejun": "Nu",
-     "facilitati": []}
+    {"nume": "Hotel Aurora", "localitate": "Poiana Brasov", "stele": 5, "pretNoapte": 520.0, "micDejun": "Da", "nrCamere": 120},
+    {"nume": "Pensiunea Valea", "localitate": "Predeal", "stele": 3, "pretNoapte": 210.5, "micDejun": "Nu", "nrCamere": 15},
+    {"nume": "Hotel Carpati", "localitate": "Sinaia", "stele": 4, "pretNoapte": 380.0, "micDejun": "Da", "nrCamere": 80},
+    {"nume": "Vila Alpina", "localitate": "Bran", "stele": 3, "pretNoapte": 245.0, "micDejun": "Da", "nrCamere": 12},
+    {"nume": "Grand Royal", "localitate": "Brasov", "stele": 5, "pretNoapte": 610.75, "micDejun": "Da", "nrCamere": 200},
+    {"nume": "Hostel Central", "localitate": "Brasov", "stele": 2, "pretNoapte": 95.0, "micDejun": "Nu", "nrCamere": 30}
   ]
 }
